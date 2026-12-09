@@ -1,20 +1,20 @@
 {
-  "name": "pypdftk",
-  "package": "pypdftk",
-  "version": "1.0.0",
-  "title": "مكتبة pypdftk — مكتبة pypdftk للغة APL للغة APL",
-  "description": "مكتبة pypdftk للغة APL. كلمات عربية للغة APL تلف حزمة pypdftk.",
-  "entry": "pypdftk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pypdftk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pypdftk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pypdftk"
+ "name": "pypdftk",
+ "package": "pypdftk",
+ "version": "1.0.0",
+ "title": "مكتبة pypdftk للغة APL",
+ "description": "مكتبة pypdftk للغة APL. كلمات عربية للغة APL تلف حزمة pypdftk.",
+ "entry": "pypdftk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pypdftk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pypdftk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pypdftk"
 }
