@@ -3,7 +3,7 @@
  "package": "pypdftk",
  "version": "1.0.0",
  "title": "مكتبة pypdftk للغة APL",
- "description": "مكتبة pypdftk للغة APL. كلمات عربية للغة APL تلف حزمة pypdftk.",
+ "description": "معالجة ملفات PDF عبر PDFTK بأسماء عربية: الدمج والتقسيم والعدّ.",
  "entry": "pypdftk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
